@@ -1,0 +1,21 @@
+[project]
+name = "lzdropsync"
+version = "0.1.0"
+description = "an audio player CLI that syncs specific moments in audio to a precise timestamp."
+readme = "README.md"
+authors = [
+    { name = "lapis-lanzuli", email = "lanzoor-programming@proton.me" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "mutagen>=1.48.1",
+    "platformdirs>=4.16.0",
+    "pygame-ce>=2.5.9",
+]
+
+[project.scripts]
+lzdropsync = "lzdropsync.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
