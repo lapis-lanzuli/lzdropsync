@@ -18,7 +18,7 @@ import pygame
 
 
 def main() -> None:
-    VERSION = "1.0.0"
+    VERSION = "0.1.1"
 
     config_path = Path(user_config_dir()) / "lzdropsync" / "config.json"
     config_path.parent.mkdir(parents=True, exist_ok=True)

@@ -1,7 +1,7 @@
 [project]
 name = "lzdropsync"
-version = "0.1.0"
-description = "an audio player CLI that syncs specific moments in audio to a precise timestamp."
+version = "0.1.1"
+description = "an audio player CLI that syncs specific moments in audio to a precise timestamp"
 readme = "README.md"
 authors = [
     { name = "lapis-lanzuli", email = "lanzoor-programming@proton.me" }
